@@ -4,8 +4,8 @@
 
   ## 📖 introduction
 안녕하세요.<br>
-노력하는 개발자 <br>
-임경찬 입니다.<br> 
+<br>
+개발자 임경찬 입니다.<br> 
 
 
 ## ♠️ problem solve <br>
